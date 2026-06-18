@@ -1,0 +1,23 @@
+.DS_Store
+.Rhistory
+.RData
+.cache/
+.matplotlib_cache/
+
+# MATLAB generated outputs
+*.asv
+*.fig
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.mat
+
+# Generated result folders
+BestFit_Optimization_Figures/
+BestFit_Optimization_Result*/
+Ensemble_Optimization_Results/
+Ensemble_Simulation_Results/
+Mechanism_Chain_Analysis/
+Scenario_Comparison_Figures_Final_Polished/
